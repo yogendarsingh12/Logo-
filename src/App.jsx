@@ -6,7 +6,7 @@ function App() {
 
   return (
  <>
- <h1 className='text-center text-2xl bg-teal-400'>routers</h1>
+
  </>
   )
 }
